@@ -1,0 +1,188 @@
+{
+    "Python Basics": [
+        {
+            "question": "What is the output of print(2 ** 3)?",
+            "options": ["5", "6", "8", "9"],
+            "answer": "8"
+        },
+        {
+            "question": "Which keyword is used to define a function in Python?",
+            "options": ["func", "def", "function", "lambda"],
+            "answer": "def"
+        },
+        {
+            "question": "What is the correct file extension for Python files?",
+            "options": [".pyth", ".pt", ".py", ".p"],
+            "answer": ".py"
+        },
+        {
+            "question": "Which of these is a Python data type?",
+            "options": ["integer", "decimal", "real", "fraction"],
+            "answer": "integer"
+        },
+        {
+            "question": "What will be the output of print(type([]))?",
+            "options": ["<class 'tuple'>", "<class 'list'>", "<class 'dict'>", "<class 'set'>"],
+            "answer": "<class 'list'>"
+        },
+        {
+            "question": "Which function is used to get user input in Python 3?",
+            "options": ["input()", "read()", "scan()", "get()"],
+            "answer": "input()"
+        },
+        {
+            "question": "What is the index of the first element in a Python list?",
+            "options": ["1", "0", "-1", "None"],
+            "answer": "0"
+        }
+    ],
+    "General Knowledge": [
+        {
+            "question": "What is the capital of France?",
+            "options": ["Berlin", "Madrid", "Paris", "Rome"],
+            "answer": "Paris"
+        },
+        {
+            "question": "Which planet is known as the Red Planet?",
+            "options": ["Earth", "Mars", "Venus", "Jupiter"],
+            "answer": "Mars"
+        },
+        {
+            "question": "Who was the first President of the United States?",
+            "options": ["George Washington", "Abraham Lincoln", "John Adams", "Thomas Jefferson"],
+            "answer": "George Washington"
+        },
+        {
+            "question": "Which ocean is the largest?",
+            "options": ["Atlantic", "Indian", "Pacific", "Arctic"],
+            "answer": "Pacific"
+        },
+        {
+            "question": "What currency is used in Japan?",
+            "options": ["Dollar", "Yen", "Peso", "Won"],
+            "answer": "Yen"
+        },
+        {
+            "question": "Which is the tallest mountain in the world?",
+            "options": ["K2", "Kangchenjunga", "Everest", "Makalu"],
+            "answer": "Everest"
+        },
+        {
+            "question": "In which country is the Great Pyramid of Giza located?",
+            "options": ["India", "Egypt", "Mexico", "Iraq"],
+            "answer": "Egypt"
+        }
+    ],
+    "Science": [
+        {
+            "question": "What is H2O commonly known as?",
+            "options": ["Oxygen", "Hydrogen", "Water", "Salt"],
+            "answer": "Water"
+        },
+        {
+            "question": "Which planet is closest to the Sun?",
+            "options": ["Earth", "Mercury", "Venus", "Mars"],
+            "answer": "Mercury"
+        },
+        {
+            "question": "What gas do humans exhale?",
+            "options": ["Oxygen", "Carbon Dioxide", "Nitrogen", "Hydrogen"],
+            "answer": "Carbon Dioxide"
+        },
+        {
+            "question": "What force keeps us on the ground?",
+            "options": ["Magnetism", "Gravity", "Friction", "Pressure"],
+            "answer": "Gravity"
+        },
+        {
+            "question": "Which part of the plant makes food?",
+            "options": ["Root", "Stem", "Leaf", "Flower"],
+            "answer": "Leaf"
+        },
+        {
+            "question": "What is the center of an atom called?",
+            "options": ["Electron", "Nucleus", "Proton", "Molecule"],
+            "answer": "Nucleus"
+        },
+        {
+            "question": "Which vitamin is produced when skin is exposed to sunlight?",
+            "options": ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"],
+            "answer": "Vitamin D"
+        }
+    ],
+    "Maths": [
+        {
+            "question": "What is 12 + 8?",
+            "options": ["18", "19", "20", "21"],
+            "answer": "20"
+        },
+        {
+            "question": "What is the square root of 49?",
+            "options": ["6", "7", "8", "9"],
+            "answer": "7"
+        },
+        {
+            "question": "What is 15 × 3?",
+            "options": ["45", "35", "50", "40"],
+            "answer": "45"
+        },
+        {
+            "question": "What is 100 divided by 25?",
+            "options": ["2", "3", "4", "5"],
+            "answer": "4"
+        },
+        {
+            "question": "What is the value of π (pi) approximately?",
+            "options": ["2.14", "3.14", "4.14", "5.14"],
+            "answer": "3.14"
+        },
+        {
+            "question": "How many sides does a hexagon have?",
+            "options": ["5", "6", "7", "8"],
+            "answer": "6"
+        },
+        {
+            "question": "What is 9 squared?",
+            "options": ["18", "81", "72", "99"],
+            "answer": "81"
+        }
+    ],
+    "Animals": [
+        {
+            "question": "Which animal is known as the King of the Jungle?",
+            "options": ["Tiger", "Lion", "Elephant", "Leopard"],
+            "answer": "Lion"
+        },
+        {
+            "question": "Which is the largest mammal?",
+            "options": ["Elephant", "Blue Whale", "Giraffe", "Shark"],
+            "answer": "Blue Whale"
+        },
+        {
+            "question": "Which bird is a symbol of peace?",
+            "options": ["Crow", "Dove", "Peacock", "Eagle"],
+            "answer": "Dove"
+        },
+        {
+            "question": "Which animal lays eggs?",
+            "options": ["Cat", "Dog", "Snake", "Cow"],
+            "answer": "Snake"
+        },
+        {
+            "question": "Which animal is the fastest on land?",
+            "options": ["Horse", "Cheetah", "Lion", "Tiger"],
+            "answer": "Cheetah"
+        },
+        {
+            "question": "Which is the tallest animal?",
+            "options": ["Giraffe", "Elephant", "Kangaroo", "Camel"],
+            "answer": "Giraffe"
+        },
+        {
+            "question": "What do pandas mainly eat?",
+            "options": ["Bamboo", "Fish", "Grass", "Insects"],
+            "answer": "Bamboo"
+        }
+    ]
+}
+
